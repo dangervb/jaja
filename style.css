@@ -10,3 +10,9 @@ input::placeholder {
     font-size: 14px;
     font-style: italic;
 }
+
+button{
+    color: bisque;
+    border-image-outset: 0ch;
+    font-style: normal;
+}
