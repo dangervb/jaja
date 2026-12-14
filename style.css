@@ -1,0 +1,12 @@
+body{
+    color: blue;
+    font-style: arial;
+    background-color: aqua;
+
+}
+
+input::placeholder {
+    color: gray;
+    font-size: 14px;
+    font-style: italic;
+}
